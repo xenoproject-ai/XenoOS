@@ -1,0 +1,16 @@
+
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="XenoOS.Desktop.DesktopView">
+
+    <Grid>
+        <TextBlock
+            Text="Welcome to XenoOS Desktop!"
+            FontSize="24"
+            Foreground="White"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"/>
+    </Grid>
+
+</UserControl>

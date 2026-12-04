@@ -1,0 +1,15 @@
+# Build files
+bin/
+obj/
+
+# IDE
+.vs/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db

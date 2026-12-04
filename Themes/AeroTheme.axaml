@@ -1,0 +1,11 @@
+
+<ResourceDictionary
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="AeroBlue" Color="#FF2B88D8"/>
+    <SolidColorBrush x:Key="AeroCyan" Color="#FF65DDEB"/>
+    <SolidColorBrush x:Key="AeroGreen" Color="#FF76C893"/>
+    <SolidColorBrush x:Key="AeroWhite" Color="#FFF5FCFF"/>
+
+</ResourceDictionary>

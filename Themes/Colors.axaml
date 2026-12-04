@@ -1,0 +1,19 @@
+<ResourceDictionary
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Aero Blue -->
+    <Color x:Key="AeroBlue">#2B88D8</Color>
+    <Color x:Key="AeroLightBlue">#65C7F7</Color>
+    <Color x:Key="AeroCyan">#65DDEB</Color>
+
+    <!-- Nature -->
+    <Color x:Key="AeroGreen">#76C893</Color>
+    <Color x:Key="AeroDarkGreen">#287A59</Color>
+
+    <!-- Neutral -->
+    <Color x:Key="AeroWhite">#F5FCFF</Color>
+    <Color x:Key="AeroGray">#A9C5D5</Color>
+    <Color x:Key="AeroDark">#173B52</Color>
+
+</ResourceDictionary>

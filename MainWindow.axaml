@@ -1,0 +1,13 @@
+
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="XenoOS.MainWindow"
+        Title="XenoOS Desktop"
+        Width="1200"
+        Height="750"
+        MinWidth="850"
+        MinHeight="550"
+        WindowStartupLocation="CenterScreen"
+        Background="#087BBF">
+
+</Window>
